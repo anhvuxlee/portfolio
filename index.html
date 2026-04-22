@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+
+    <link rel="stylesheet" href="styles/style.css">
+
+    <!-- PWA manifest -->
+    <link rel="manifest" href="manifest.json">
+    
+    <meta name="theme-color" content="#000000">
+</head>
+
+<body>
+
+<header>
+    <h1>My Portfolio</h1>
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="qualifications.html">Qualifications</a>
+    <a href="skills.html">Skills</a>
+</nav>
+
+<!-- About Me -->
+<section>
+    <h2>About Me</h2>
+    <img src="img1.jpg" alt="my image" width="200">
+    <p>I am Le Anh Vu, a student who is interested in technology and web development.</p>
+    <p>I am currently learning HTML, CSS and JavaScript to improve my programming skills.</p>
+</section>
+
+<!-- Interests -->
+<section>
+    <h2>My Interests</h2>
+    <img src="img2.jpg" alt="interest image" width="200">
+    <p>I enjoy playing football, video games, and exploring the world.</p>
+    <p>I also like learning soft skills such as communication and teamwork.</p>
+</section>
+
+<!-- Goals -->
+<section>
+    <h2>My Goals</h2>
+    <img src="img3.jpg" alt="goal image" width="200">
+    <p>My goal is to improve my coding skills and gain real-world experience.</p>
+    <p>In the future, I want to become a Fintech Developer.</p>
+</section>
+
+<!-- Skills List -->
+<section>
+    <h2>My Skills</h2>
+
+    <ul>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>Learning JavaScript</li>
+    </ul>
+
+    <ol>
+        <li>Study</li>
+        <li>Practice</li>
+        <li>Build projects</li>
+    </ol>
+</section>
+
+<footer>
+    <p>Contact: 30066917@st.buv.edu.vn</p>
+</footer>
+
+<!-- Service Worker -->
+<script>
+if ('serviceWorker' in navigator) {
+    window.addEventListener('load', function() {
+        navigator.serviceWorker.register('serviceworker.js')
+        .then(function() {
+            console.log("Service Worker registered successfully");
+        })
+        .catch(function(error) {
+            console.log("Service Worker failed:", error);
+        });
+    });
+}
+</script>
+
+</body>
+</html>
