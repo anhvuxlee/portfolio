@@ -2,57 +2,177 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>Qualifications</title>
-    <link rel="stylesheet" href="styles/style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Education, awards, and practical experience of Le Anh Vu.">
+    <meta name="theme-color" content="#0a2540">
+
+    <title>Qualifications | Le Anh Vu</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="manifest" href="manifest.json">
+    <link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
 </head>
 
 <body>
 
-<header>
-    <h1>My Qualifications</h1>
+<!-- ============ HEADER ============ -->
+<header class="site-header">
+    <div class="container header-inner">
+        <div class="brand">
+            <span class="brand-logo" aria-hidden="true">$</span>
+            <div class="brand-text">
+                <h1 class="brand-name">Le Anh Vu</h1>
+                <p class="brand-tagline">Aspiring Software Engineer</p>
+            </div>
+        </div>
+    </div>
 </header>
 
-<nav>
-    <a href="index.html">Home</a>
-    <a href="qualifications.html">Qualifications</a>
-    <a href="skills.html">Skills</a>
+<!-- ============ NAVIGATION ============ -->
+<nav class="site-nav" aria-label="Primary navigation">
+    <div class="container">
+        <ul class="nav-list">
+            <li><a href="index.html" class="nav-link">Home</a></li>
+            <li><a href="qualifications.html" class="nav-link active" aria-current="page">Qualifications</a></li>
+            <li><a href="skills.html" class="nav-link">Skills</a></li>
+        </ul>
+    </div>
 </nav>
 
-<table border="1">
-    <tr>
-        <th>Year</th>
-        <th>Course</th>
-        <th>School</th>
-    </tr>
+<!-- ============ MAIN CONTENT ============ -->
+<main class="container">
 
-    <tr>
-        <td>2025</td>
-        <td>Software Development</td>
-        <td>BUV</td>
-    </tr>
+    <section class="section">
+        <h2 class="section-title">Education &amp; Qualifications</h2>
+        <p class="lead">Below is a summary of my education, achievements, and practical experience. My expected graduation year is 2028, and I continue to develop my skills through coursework and software projects.</p>
+    </section>
 
-    <tr>
-        <td>2026</td>
-        <td>Web Development</td>
-        <td>BUV</td>
-    </tr>
+    <!-- Responsive table wrapped in a scrollable container for small screens -->
+    <section class="section">
+        <h3 class="subhead">Academic Record</h3>
 
-    <tr>
-        <td>2027</td>
-        <td>Computer Graphics</td>
-        <td>BUV</td>
-    </tr>
+        <div class="table-wrapper">
+            <table class="data-table">
+                <caption>My Computer Science studies at British University Vietnam</caption>
 
-    <tfoot>
-        <tr>
-            <td colspan="3">Courses for the following years</td>
-        </tr>
-    </tfoot>
-</table>
+                <!-- Table header with appropriate headings -->
+                <thead>
+                    <tr>
+                        <th scope="col">Year</th>
+                        <th scope="col">Module / Course</th>
+                        <th scope="col">Institution</th>
+                        <th scope="col">Key Focus</th>
+                        <th scope="col">Status</th>
+                    </tr>
+                </thead>
 
-<footer>
-    <p>Contact: 30066917@st.buv.edu.vn</p>
+                <!-- Table body with at least 3 rows -->
+                <tbody>
+                    <tr>
+                        <td>2025</td>
+                        <td>Computer Science — Year 1</td>
+                        <td>British University Vietnam</td>
+                        <td>Programming fundamentals and computing concepts</td>
+                        <td><span class="status-badge status-done">Completed</span></td>
+                    </tr>
+                    <tr>
+                        <td>2026</td>
+                        <td>Computer Science — Year 2</td>
+                        <td>British University Vietnam</td>
+                        <td>Programming, data structures, algorithms, and software development</td>
+                        <td><span class="status-badge status-current">In Progress</span></td>
+                    </tr>
+                    <tr>
+                        <td>2027</td>
+                        <td>Computer Science — Year 3</td>
+                        <td>British University Vietnam</td>
+                        <td>Further software engineering study and project work</td>
+                        <td><span class="status-badge status-upcoming">Upcoming</span></td>
+                    </tr>
+                    <tr>
+                        <td>2028</td>
+                        <td>Final stage of degree</td>
+                        <td>British University Vietnam</td>
+                        <td>Completion of degree requirements</td>
+                        <td><span class="status-badge status-upcoming">Planned</span></td>
+                    </tr>
+                </tbody>
+
+                <!-- Table footer -->
+                <tfoot>
+                    <tr>
+                        <td colspan="5">Expected graduation: 2028 — Computer Science, British University Vietnam</td>
+                    </tr>
+                </tfoot>
+            </table>
+        </div>
+    </section>
+
+    <!-- Awards and recognition -->
+    <section class="section">
+        <h3 class="subhead">Awards &amp; Recognition</h3>
+        <ul class="bullet-list">
+            <li>WICO 2023 — Gold Award</li>
+            <li>“Think Better, Decide Smarter” — Pass</li>
+        </ul>
+    </section>
+
+    <!-- Practical experience -->
+    <section class="section">
+        <h3 class="subhead">Practical Experience</h3>
+        <ul class="bullet-list">
+            <li>Software Development Practice — three-month part-time supervised practice during Summer 2026.</li>
+        </ul>
+    </section>
+
+    <!-- Projects -->
+    <section class="section">
+        <h3 class="subhead">Selected Projects</h3>
+        <ul class="bullet-list">
+            <li>Library Management System — Java project.</li>
+            <li>Facebook Clone — frontend project built with HTML and CSS.</li>
+        </ul>
+    </section>
+
+    <!-- Additional learning -->
+    <section class="section">
+        <h3 class="subhead">Additional Learning</h3>
+        <ul class="bullet-list">
+            <li>Chinese language studies — ongoing at Ecochi.</li>
+        </ul>
+    </section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+    <div class="container footer-inner">
+        <div class="footer-col">
+            <h4 class="footer-title">Contact</h4>
+            <p>Email: <a href="mailto:30066917@st.buv.edu.vn">30066917@st.buv.edu.vn</a></p>
+            <p>Location: Hanoi, Vietnam</p>
+        </div>
+        <div class="footer-col">
+            <h4 class="footer-title">Image Credits</h4>
+            <p>All illustrations on this site are custom SVG graphics created by the author. No third-party images are used.</p>
+        </div>
+        <div class="footer-col">
+            <h4 class="footer-title">About This Site</h4>
+            <p>Built with hand-written HTML and CSS. No frameworks. Progressive Web App with offline support.</p>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p>&copy; 2026 Le Anh Vu — Software Developer Portfolio.</p>
+    </div>
 </footer>
+
+<script>
+    if ('serviceWorker' in navigator) {
+        window.addEventListener('load', function () {
+            navigator.serviceWorker.register('sw.js');
+        });
+    }
+</script>
 
 </body>
 </html>
