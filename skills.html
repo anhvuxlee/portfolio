@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Skills and CSS demonstration page for Le Anh Vu’s software developer portfolio.">
+    <meta name="theme-color" content="#0a2540">
+
+    <title>Skills | Le Anh Vu</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="manifest" href="manifest.json">
+    <link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
+</head>
+
+<body>
+
+<header class="site-header">
+    <div class="container header-inner">
+        <div class="brand">
+            <span class="brand-logo" aria-hidden="true">$</span>
+            <div class="brand-text">
+                <h1 class="brand-name">Le Anh Vu</h1>
+                <p class="brand-tagline">Aspiring Software Engineer</p>
+            </div>
+        </div>
+    </div>
+</header>
+
+<nav class="site-nav" aria-label="Primary navigation">
+    <div class="container">
+        <ul class="nav-list">
+            <li><a href="index.html" class="nav-link">Home</a></li>
+            <li><a href="qualifications.html" class="nav-link">Qualifications</a></li>
+            <li><a href="skills.html" class="nav-link active" aria-current="page">Skills</a></li>
+        </ul>
+    </div>
+</nav>
+
+<main class="container">
+
+    <section class="section">
+        <h2 class="section-title">Technical Skills &amp; CSS Demonstration</h2>
+        <p class="lead">
+            My current technical learning includes Java, HTML, CSS, and JavaScript, alongside programming fundamentals and software development concepts.
+            <strong>CSS (Cascading Style Sheets)</strong> controls how web pages look — including colours, typography, layout, and responsive behaviour.
+            The two examples below use <em>exactly the same HTML structure</em> but link to different stylesheets to demonstrate how CSS can change a page's appearance.
+        </p>
+    </section>
+
+    <section class="section">
+        <h3 class="subhead">Sample Topic: Web Interface Design</h3>
+        <p>Both example pages show the same mock dashboard structure with two different visual themes.</p>
+
+        <div class="card-grid">
+
+            <!-- Example 1 -->
+            <article class="card">
+                <img src="img/demo-light.svg" alt="Preview of a light professional dashboard design" class="card-img" loading="lazy">
+                <div class="card-body">
+                    <h3 class="card-title">Example 1 — Professional Light Theme</h3>
+                    <p>A clean, professional design that focuses on clarity, whitespace, and a calm colour palette. Animations are subtle and purposeful.</p>
+                    <a href="css1.html" class="button">View Example 1</a>
+                </div>
+            </article>
+
+            <!-- Example 2 -->
+            <article class="card">
+                <img src="img/demo-dark.svg" alt="Preview of a dark modern trading dashboard design" class="card-img" loading="lazy">
+                <div class="card-body">
+                    <h3 class="card-title">Example 2 — Modern Dark Trading Theme</h3>
+                    <p>A bold dark theme with high-contrast accents, a monospace aesthetic, and a more energetic animated entrance.</p>
+                    <a href="css2.html" class="button">View Example 2</a>
+                </div>
+            </article>
+
+        </div>
+    </section>
+
+    <section class="section">
+        <h3 class="subhead">What These Examples Demonstrate</h3>
+        <ul class="bullet-list">
+            <li>Separation of content (HTML) from presentation (CSS) — a core web standard</li>
+            <li>Responsive, mobile-first layouts that adapt from phone to desktop</li>
+            <li>Understanding how colour palettes, typography, and spacing affect usability</li>
+            <li>CSS animations that run on page load and stop after an appropriate time</li>
+            <li>DRY, standards-compliant CSS using CSS custom properties and logical class naming</li>
+        </ul>
+    </section>
+
+</main>
+
+<footer class="site-footer">
+    <div class="container footer-inner">
+        <div class="footer-col">
+            <h4 class="footer-title">Contact</h4>
+            <p>Email: <a href="mailto:30066917@st.buv.edu.vn">30066917@st.buv.edu.vn</a></p>
+            <p>Location: Hanoi, Vietnam</p>
+        </div>
+        <div class="footer-col">
+            <h4 class="footer-title">Image Credits</h4>
+            <p>All illustrations on this site are custom SVG graphics created by the author. No third-party images are used.</p>
+        </div>
+        <div class="footer-col">
+            <h4 class="footer-title">About This Site</h4>
+            <p>Built with hand-written HTML and CSS. No frameworks. Progressive Web App with offline support.</p>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p>&copy; 2026 Le Anh Vu — Software Developer Portfolio.</p>
+    </div>
+</footer>
+
+<script>
+    if ('serviceWorker' in navigator) {
+        window.addEventListener('load', function () {
+            navigator.serviceWorker.register('sw.js');
+        });
+    }
+</script>
+
+</body>
+</html>
